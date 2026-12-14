@@ -2,16 +2,6 @@ name: Build MultiTele
 
 on:
   workflow_dispatch:
-  push:
-    branches: [ main ]
-    paths:
-      - 'Manager.mm'
-      - 'Makefile'
-      - 'control'
-      - 'Tweaks/**'
-      - 'Runtime/**'
-      - 'scripts/**'
-      - '.github/workflows/build.yml'
 
 jobs:
   build:
